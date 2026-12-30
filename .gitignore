@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# downloaded data and trained models are not kept in the repo
+stemcell_project/
+data/
+*.csv
+*.joblib
+!figures/*.csv
